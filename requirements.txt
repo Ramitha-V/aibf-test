@@ -1,7 +1,4 @@
-fastapi
-uvicorn[standard]
-python-multipart
-jinja2
+streamlit
 yfinance
 pandas
 ta
@@ -11,7 +8,3 @@ backtesting
 plotly
 joblib
 numpy
-gunicorn
-azure-storage-queue
-azure-storage-blob
-supervisor

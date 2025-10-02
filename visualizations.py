@@ -38,13 +38,13 @@ def generate_results_plot(stats, df_with_signals, ticker):
             marker=dict(color='#FF006A', size=10, symbol='triangle-down', line=dict(width=1, color='DarkSlateGrey'))
         ), row=2, col=1)
 
-    # Update layout and styling
+    # --- MODIFIED: Removed the main title_text argument ---
     fig.update_layout(
-        title_text=f'Backtest Performance for {ticker}', title_x=0.5,
-        height=800, template='plotly_dark',
+        height=800, 
+        template='plotly_dark',
         legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="right", x=1)
     )
     fig.update_yaxes(title_text="Portfolio Value ($)", row=1, col=1)
     fig.update_yaxes(title_text="Stock Price ($)", row=2, col=1)
     
-    return fig.to_html(full_html=False, include_plotlyjs='cdn')
+    return fig
