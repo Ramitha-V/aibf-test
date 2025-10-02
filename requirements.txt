@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+python-multipart
+jinja2
+yfinance
+pandas
+ta
+scikit-learn
+xgboost
+backtesting
+plotly
+joblib
+numpy
+gunicorn
+azure-storage-queue
+azure-storage-blob
+supervisor
